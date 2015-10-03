@@ -22,16 +22,18 @@ The interface is very simple, so translating it into another programming languag
 You need to define the JSON message structure that the bots will read and interpret. This is entirely up to the game developer; All we recommend is to keep it simple!
 
 ### Step 3 - create testing bots
-You can download and install the bot SDK and write a very simple - even randomized - script to test all the control points you've outlined in the protocol.
+You can download and install the bot SDK and write a very simple - even randomized - script to test all the control points you've outlined in the protocol. Just follow the implementation in the sample bot scripts in the repo.
 
 ### Step 4 - Start up a local Kiboto server
-Download and install the Kiboto server. Configure it to run on a local network (more detailed instructions on how to do this coming soon).
+- Download and install the Kiboto server.
+- Configure it to run on a local network (more detailed instructions on how to do this coming soon).
 
 ### Step 5 - testing your integration
-Start up the game server, the Kiboto server - optionally on another machine.
-Start the game clients on each competing computers and initialize a game session, configuring the bot connection.
-Once the session is open, you can minimize the game on each computer and start the bots.
-Once they successfully connect, simply maximize the game and watch the bots go.
+- Start the game server
+- Start the Kiboto server - optionally on another machine.
+- Start the game clients on each competing computers and initialize a game session, configuring the bot connection.
+- Once the session is open, you can minimize the game on each computer and start the bots.
+- Once they successfully connect, simply maximize the game and watch the bots go.
 
 ## The HTTP Interface
 Coming soon.
