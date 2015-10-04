@@ -9,6 +9,7 @@ Kiboto assumes a basic multiplayer game setup where your game has a server and c
 What you need:
 - game server
 - two computers with your game's client on it (competitors)
+  if your game is a web game, you just need one computer and two tabs open on your browser
 - kiboto game, server, and bot repos
 
 ### Step 1 - integrate the game SDK into the client code
