@@ -39,7 +39,7 @@ You can download and install the bot SDK and write a very simple - even randomiz
 - Once the session is open, you can minimize the game on each computer and start the bots.
 - Once they successfully connect, simply maximize the game and watch the bots go.
 
-## The HTTP Interface - creating your own client interface
+## The HTTP Interface - creating your own client SDK
 You might have implemented your game in another language or engine, like C#, C++, unity, unreal, etc.
 Not a problem! The interface to connect to a Kiboto server is very simple.
 
