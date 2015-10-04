@@ -79,6 +79,6 @@ Where `<your_session_id>` is the same one specified in the initialization, and `
 ### Step 3
 The bots will respond to your POST request with a JSON action payload. Your game can then interpret this action as specified by your protocol. Simply keep sending events and listening for actions for as long as the match lasts.
 
-That's it!
+## That's it!
 
-If you have any problems, or questions, you can ask them on the [Kiboto user group](https://groups.google.com/forum/#!forum/kibotosupport)
+If you have any problems, or questions, you can ask them on the [Kiboto user group](https://groups.google.com/forum/#!forum/kibotosupport). Simply ask to join and you will be approved.
