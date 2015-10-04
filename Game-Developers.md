@@ -77,4 +77,4 @@ The bots will respond to your POST request with a JSON action payload. Your game
 
 That's it!
 
-If you have any problems, or questions, you can ask them on the[Kiboto user group](https://groups.google.com/forum/#!forum/kibotosupport)
+If you have any problems, or questions, you can ask them on the [Kiboto user group](https://groups.google.com/forum/#!forum/kibotosupport)
