@@ -79,6 +79,20 @@ Where `<your_session_id>` is the same one specified in the initialization, and `
 ### Step 3
 The bots will respond to your POST request with a JSON action payload. Your game can then interpret this action as specified by your protocol. Simply keep sending events and listening for actions for as long as the match lasts.
 
+## The resulting workflow
+Anyone should be able to host a competitive AI session when the SDK is integrated into the game client. The end goal is to have this workflow in place:
+
+1. start up the kiboto server
+2. start up the game client
+3. enable kiboto mode if it is featured in the game
+4. select the kiboto server by domain or IP
+5. start the match
+6. The game should then wait for the bots to start before beginning the session.
+7. start up a bot, and/or wait for others to start theirs
+8. watch the bots take control
+
 ## That's it!
 
 If you have any problems, or questions, you can ask them on the [Kiboto user group](https://groups.google.com/forum/#!forum/kibotosupport). Simply ask to join and you will be approved.
+
+You should also reach out to info@kiboto.com for direct support. It is encouraged at this stage.
