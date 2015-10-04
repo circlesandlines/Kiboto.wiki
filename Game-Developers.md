@@ -49,7 +49,7 @@ http://<hostname>:<port>/session?game_id=<your_game>&session_id=<your_session_id
 ```
 
 ```
-<hostname>: Where is the Kiboto server being run? Either a domain or IP address.
+<hostname>: Where is the Kiboto server being run? Either a domain or IP address. This can be localhost if you are just testing.
 <port>: The port the Kiboto server is listening on
 <your_game>: This is the name of your game, or a unique identifier of your choosing
 <your_session_id>: Normally, each match has a unique ID to organize all actions with. That is your session ID.
