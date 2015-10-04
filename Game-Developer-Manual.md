@@ -7,7 +7,7 @@ An example would be a virtual game of chess: The game tells bot-1 what the board
 Kiboto assumes a basic multiplayer game setup where your game has a server and clients that initiate sessions (aka matches). We will go over setting up a local AI session by integrating the Game SDK into the client.
 
 What you need:
-- game server
+- a game you are working on that has a client and server component
 - two computers with your game's client on it (competitors).
 
   if your game is web-based, you just need one computer and two tabs open to your game client in your browser
