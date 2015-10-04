@@ -42,7 +42,7 @@ Not a problem! The interface to connect to a Kiboto server is very simple.
 ### Step 1 - initialize the session
 You need to notify the Kiboto server that you want to start listening for bot actions and sending in-game events. You do this by firing an HTTP GET request to the following url:
 
-`http://<hostname>:<port>/session?game_id=<your_game>&session_id=<your_session_id>&player_id=<the_player_id>`
+```http://<hostname>:<port>/session?game_id=<your_game>&session_id=<your_session_id>&player_id=<the_player_id>```
 
 ```
 <hostname>: Where is the Kiboto server being run? Either a domain or IP address.
@@ -75,6 +75,4 @@ The bots will respond to your POST request with a JSON action payload. Your game
 
 That's it!
 
-If you have any problems, or questions, you can ask them on the Kiboto user group:
-
-[GitHub](https://groups.google.com/forum/#!forum/kibotosupport)
+If you have any problems, or questions, you can ask them on the[Kiboto user group](https://groups.google.com/forum/#!forum/kibotosupport)
