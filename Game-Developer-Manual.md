@@ -4,7 +4,7 @@ An example would be a virtual game of chess: The game tells bot-1 what the board
 
 ## Setup
 
-Kiboto assumes a basic multiplayer game setup where your game has a server and clients that initiate sessions (aka matches). We will go over setting up a local AI session by integrating the Game SDK into the client.
+Kiboto assumes a basic multiplayer game setup where your game has a server and clients that initiate sessions (aka. matches). We will go over setting up a local AI session by integrating the Game SDK into the client.
 
 What you need:
 - a game you are working on that has a client and server component
@@ -15,7 +15,7 @@ What you need:
 
 ### Step 1 - integrate the game SDK into the client code
 The sample given is implemented in javascript, and gives a basic idea of how the SDK works. It does 3 things:
-- initialize the AI session's metadata
+- initialize the match's metadata - session ID, game ID, player ID
 - connect to the Kiboto server to initialize the session
 - send game defined events to the Kiboto server
 - [optionally] store the replies into a message queue
