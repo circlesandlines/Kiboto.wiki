@@ -55,7 +55,7 @@ http://<hostname>:<port>/session?game_id=<your_game>&session_id=<your_session_id
 <port>: The port the Kiboto server is listening on
 <your_game>: This is the name of your game, or a unique identifier of your choosing
 <your_session_id>: Normally, each match has a unique ID to organize all actions with. That is your session ID.
-<the_player_id>: Each player connected to the match will have their own identifier. we leave this to the game to decide, as usually, It would store an ID anyway
+<the_player_id>: Each player connected to the match will have their own identifier. we leave this to the game to decide, as usually, it would store an ID anyway
 ```
 
 If the HTTP request returns a status code of 200, it means that the bot has connected, and you may notify the game server. In your game server, if both bots have successfully connected, you may start the match.
