@@ -4,7 +4,7 @@ An example would be a virtual game of chess: The game tells bot-1 what the board
 
 This guide has 2 sections:
 
-###### Setup
+###### 1. Setup
 This is an overview of how to set up and run Kiboto in a local environment in order to test the game integration. It doesn't cover technical integration; for that, you can check out the readme in the game SDK repo, and the sample game:
 
 [KibotoGameSDK](https://github.com/circlesandlines/KibotoGameSDK)
@@ -14,7 +14,7 @@ You can also use and study the "start_local_demo" recipe for an automated workfl
 
 [Kiboto Recipes](https://github.com/circlesandlines/KibotoRecipes/blob/master/start_local_demo)
 
-##### HTTP Interface
+###### 2. HTTP Interface
 This is for creating your own clients in any language.
 
 ## Setup
