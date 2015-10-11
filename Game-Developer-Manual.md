@@ -1,8 +1,9 @@
+### Overview
 Integrating the Kiboto Game SDK into your game client allows bot developers to control the game with AI, instead of a traditional human player. It does this by firing event messages to a Kiboto server, which then routes the events to subscribing bot servers. The bots then decide what to do and send action messages back to the game through Kiboto. The game then executes those actions depending on an agreed protocol between game and bots.
 
 An example would be a virtual game of chess: The game tells bot-1 what the board layout is, and that it's turn is up. The bot replies Knight to A5, and the game state updates if it's a legal move. The game then tells bot-2 the new board layout, and that it's turn is up. Rinse and repeat.
 
-This guide has 2 sections:
+##### This guide has 2 sections:
 
 ###### 1. Setup
 This is an overview of how to set up and run Kiboto in a local environment in order to test the game integration. It doesn't cover technical integration; for that, you can check out the readme in the game SDK repo, and the sample game:
