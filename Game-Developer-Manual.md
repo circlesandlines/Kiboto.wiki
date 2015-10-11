@@ -13,7 +13,7 @@ This is an overview of how to set up and run Kiboto in a local environment in or
 
 You can also use and study the "start_local_demo" recipe for an automated workflow. You can just change the script names from the default samples to your own!
 
-[Kiboto Recipes](https://github.com/circlesandlines/KibotoRecipes/blob/master/start_local_demo)
+- [Kiboto Recipes](https://github.com/circlesandlines/KibotoRecipes/blob/master/start_local_demo)
 
 ###### 2. HTTP Interface
 This is for creating your own clients in any language.
