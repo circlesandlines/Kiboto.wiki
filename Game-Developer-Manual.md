@@ -16,7 +16,7 @@ You can also use and study the "start_local_demo" recipe for an automated workfl
 - [Kiboto Recipes](https://github.com/circlesandlines/KibotoRecipes/blob/master/start_local_demo)
 
 ###### 2. HTTP Interface
-This is for creating your own clients in any language.
+This is for creating your own clients in any language by covering the HTTP interface to the Kiboto server.
 
 ## Setup
 
