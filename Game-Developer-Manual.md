@@ -9,7 +9,7 @@ An example would be a virtual game of chess: The game tells bot-1 what the board
 This is an overview of how to set up and run Kiboto in a local environment in order to test the game integration. It doesn't cover technical integration; for that, you can check out the readme in the game SDK repo, and the sample game:
 
 - [KibotoGameSDK](https://github.com/circlesandlines/KibotoGameSDK)
-- [Bare Bones Game Sample](https://github.com/circlesandlines/KibotoGameSDK/blob/master/index.html)
+- [Bare Bones Game Sample](https://drive.google.com/folderview?id=0B7ZGS1ASW7bhYW14Qko4aDlOemc&usp=sharing)
 
 You can also use and study the "start_local_demo" recipe for an automated workflow. You can just change the script names from the default samples to your own!
 
